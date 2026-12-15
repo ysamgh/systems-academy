@@ -58,14 +58,14 @@ import '../../../styles/global.css';
     <div class="codebox"><div class="code-label">C · SOURCE CODE</div><pre><code>int enabled = 1;
 int sensor_ok = 0;
 
-if (enabled && sensor_ok) {
+if (enabled && sensor_ok) &#123;
     start_motor();
-}</code></pre></div>
+&#125;</code></pre></div>
     <p data-t="asmText">At the machine level, the compiler could test one value, branch if zero, then test the other. The exact instructions depend on the target architecture and optimization settings. Inspect the generated assembly instead of guessing.</p>
     <div class="codebox"><div class="code-label">EXPERIMENT · TERMUX / LINUX</div><pre><code>cat > logic.c <<'EOF'
-int check(int a, int b) {
+int check(int a, int b) &#123;
     return a && b;
-}
+&#125;
 EOF
 
 gcc -O0 -S logic.c -o logic-O0.s
