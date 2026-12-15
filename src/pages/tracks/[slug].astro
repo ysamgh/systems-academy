@@ -1,0 +1,43 @@
+---
+import '../../styles/global.css';
+import { tracks } from '../../data/tracks';
+export function getStaticPaths() {
+  return tracks.map(track => ({ params: { slug: track.slug }, props: { track } }));
+}
+const { track } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="theme-color" content="#f5f4ee" />
+<meta name="description" content={track.summary} /><title>{track.title} | Systems Engineering Academy</title><link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<style>
+.track-shell{width:min(980px,calc(100% - 36px));margin:auto;padding:42px 0 85px}.track-hero{padding:clamp(24px,5vw,48px);border:1px solid #dce2dc;border-radius:20px;background:linear-gradient(135deg,#fffefa,#e8f1eb);box-shadow:0 12px 35px #263b3208}.track-eyebrow{font:700 10px 'DM Mono',monospace;letter-spacing:1.4px;color:#087f78}.track-hero h1{font-size:clamp(32px,5vw,52px);line-height:1.2;letter-spacing:-1.5px;margin:15px 0 10px}.track-hero>p{max-width:760px;color:#536671;font-size:15px;line-height:1.9;margin:0}html[dir=rtl] .track-hero h1{letter-spacing:0}.track-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:19px}.track-tags span{font-size:10px;padding:5px 10px;border:1px solid #d5e2da;border-radius:30px;background:#fffefa;color:#52666b}.track-layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(230px,.6fr);gap:18px;margin-top:25px;align-items:start}.track-panel{padding:23px;background:#fffefa;border:1px solid #dce2dc;border-radius:15px}.track-panel h2{font-size:21px;margin:0 0 15px}.module-list{display:grid;gap:9px}.module{display:flex;gap:12px;align-items:flex-start;padding:12px;border:1px solid #e2e8e2;border-radius:10px;background:#fcfcf8}.module-no{flex:0 0 27px;height:27px;border-radius:8px;background:#e3f2ed;color:#087f78;display:grid;place-items:center;font:700 10px 'DM Mono',monospace}.module h3{font-size:13px;margin:1px 0 0}.side-panel{background:#edf3ee}.side-block+.side-block{border-top:1px solid #d7e0da;margin-top:17px;padding-top:16px}.side-block h3{font-size:12px;margin:0 0 7px}.side-block p,.side-block li{font-size:11px;line-height:1.8;color:#60717d}.side-block p{margin:0}.side-block ul{margin:0;padding-inline-start:18px}.project-panel{margin-top:16px;background:#1d3440;color:#f1f6f3;border-radius:14px;padding:20px}.project-panel h2{font-size:17px;margin:0 0 7px}.project-panel p{font-size:12px;color:#c0d0cc;line-height:1.9;margin:0}.track-nav{display:flex;justify-content:space-between;gap:15px;border-top:1px solid #dce2dc;margin-top:30px;padding-top:20px;font-size:11px;color:#087f78}.lab-link{display:inline-flex;margin-bottom:15px;padding:9px 12px;border-radius:8px;background:#e3f2ed;color:#087f78;font-size:11px;font-weight:700}@media(max-width:700px){.track-shell{padding-top:22px}.track-layout{grid-template-columns:1fr}.track-hero{border-radius:16px}.track-panel{padding:18px}.track-nav{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/"><span class="brand-mark">S<span>.</span></span><span>Systems Engineering Academy<small>UNDERSTAND THE MACHINE</small></span></a><div class="top-actions"><button class="lang-switch" id="langSwitch" type="button">فا</button><a class="github-link" href="/curriculum/">Curriculum ↗</a></div></header>
+<main class="track-shell">
+<div class="track-eyebrow"><span data-i18n="eyebrow">LEARNING PATH</span> · {track.number} / 07</div>
+<section class="track-hero"><h1 data-en={track.title} data-fa={track.titleFa}>{track.title}</h1><p data-en={track.summary} data-fa={track.summaryFa}>{track.summary}</p><div class="track-tags"><span data-en={track.level} data-fa={track.levelFa}>{track.level}</span><span data-i18n="modules">{track.modules.length} structured modules</span><span data-i18n="status">Curriculum roadmap</span></div></section>
+<div class="track-layout">
+<section class="track-panel">
+{track.slug === 'digital-logic' && <a class="lab-link" href="/labs/logic-gates/" data-i18n="openLab">Open interactive gate lab ↗</a>}
+<h2 data-i18n="syllabus">What you will study</h2>
+<div class="module-list">{track.modules.map((module,i)=><article class="module"><span class="module-no">{String(i+1).padStart(2,'0')}</span><h3 data-en={module[0]} data-fa={module[1]}>{module[0]}</h3></article>)}</div>
+<section class="project-panel"><h2 data-i18n="projectTitle">Engineering outcome</h2><p data-en={track.project} data-fa={track.projectFa}>{track.project}</p></section>
+</section>
+<aside class="track-panel side-panel">
+<div class="side-block"><h3 data-i18n="outcomeTitle">Learning outcome</h3><p data-en={track.outcome} data-fa={track.outcomeFa}>{track.outcome}</p></div>
+<div class="side-block"><h3 data-i18n="prereqTitle">Prerequisites</h3>{track.prerequisites.length ? <ul>{track.prerequisites.map((slug,i)=><li><a href={`/tracks/${slug}/`} data-en={tracks.find(item=>item.slug===slug)?.title || slug} data-fa={track.prerequisitesFa[i] || slug}>{tracks.find(item=>item.slug===slug)?.title || slug}</a></li>)}</ul> : <p data-i18n="noPrereq">No formal prerequisite. Start here.</p>}</div>
+<div class="side-block"><h3 data-i18n="connectionsTitle">Connected paths</h3><ul>{track.connects.map((slug,i)=><li><a href={`/tracks/${slug}/`} data-en={tracks.find(item=>item.slug===slug)?.title || slug} data-fa={track.connectsFa[i]}>{tracks.find(item=>item.slug===slug)?.title || slug}</a></li>)}</ul></div>
+</aside></div>
+<footer class="track-nav"><a href="/curriculum/" data-i18n="backMap">← Curriculum map</a><a href="/" data-i18n="backHome">Back to academy</a></footer>
+</main>
+<script>
+const labels={en:{eyebrow:'LEARNING PATH',modules:'structured modules',status:'Curriculum roadmap',syllabus:'What you will study',projectTitle:'Engineering outcome',outcomeTitle:'Learning outcome',prereqTitle:'Prerequisites',noPrereq:'No formal prerequisite. Start here.',connectionsTitle:'Connected paths',backMap:'← Curriculum map',backHome:'Back to academy',openLab:'Open interactive gate lab ↗'},fa:{eyebrow:'مسیر یادگیری',modules:'ماژول ساختاریافته',status:'نقشه راه برنامه آموزشی',syllabus:'چه چیزهایی می‌آموزید؟',projectTitle:'خروجی مهندسی',outcomeTitle:'نتیجه یادگیری',prereqTitle:'پیش‌نیازها',noPrereq:'پیش‌نیاز رسمی ندارد؛ از اینجا شروع کنید.',connectionsTitle:'مسیرهای مرتبط',backMap:'بازگشت به نقشه دانش ←',backHome:'بازگشت به آکادمی',openLab:'ورود به آزمایشگاه گیت‌ها ↗'}};
+let lang=localStorage.getItem('sa-language')||'fa';const btn=document.getElementById('langSwitch');
+function setLang(next){lang=next;localStorage.setItem('sa-language',next);document.documentElement.lang=next;document.documentElement.dir=next==='fa'?'rtl':'ltr';document.querySelectorAll('[data-i18n]').forEach(el=>{const value=labels[next][el.dataset.i18n];if(value)el.textContent=value});document.querySelectorAll('[data-en][data-fa]').forEach(el=>el.textContent=el.dataset[next]);btn.textContent=next==='en'?'فا':'EN'}
+btn.addEventListener('click',()=>setLang(lang==='en'?'fa':'en'));setLang(lang);
+</script>
+</body></html>
