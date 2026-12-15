@@ -28,7 +28,12 @@ import '../../styles/global.css';
 <div class="gate-output"><div><b>NOR</b><small data-i18n="notOr">NOT OR</small></div><span class="gate-value" id="norOut">1</span></div>
 <div class="gate-output"><div><b>NOT A</b><small data-i18n="invertA">Invert A</small></div><span class="gate-value" id="notOut">1</span></div>
 </div></section></div>
-<section class="lab-panel truth-panel"><h2 data-i18n="truthTitle">Complete truth table</h2><div style="overflow-x:auto"><table class="truth-table"><thead><tr><th>A</th><th>B</th><th>AND</th><th>OR</th><th>XOR</th><th>NAND</th><th>NOR</th><th>NOT A</th></tr></thead><tbody><tr data-row data-a="0" data-b="0"><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr><tr data-row data-a="0" data-b="1"><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr data-row data-a="1" data-b="0"><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td></tr><tr data-row data-a="1" data-b="1"><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td></tr></tbody></table></div></section>
+<section class="lab-panel truth-panel"><h2 data-i18n="truthTitle">Complete truth table</h2><div style="overflow-x:auto"><table class="truth-table"><thead><tr><th>A</th><th>B</th><th>AND</th><th>OR</th><th>XOR</th><th>NAND</th><th>NOR</th><th>NOT A</th></tr></thead><tbody>
+<tr data-row data-a="0" data-b="0"><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+<tr data-row data-a="0" data-b="1"><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+<tr data-row data-a="1" data-b="0"><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+<tr data-row data-a="1" data-b="1"><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+</tbody></table></div></section>
 <section class="lab-explain"><h2 data-i18n="whyTitle">What this experiment demonstrates</h2><p data-i18n="whyText">A gate is a function over logical inputs. AND, OR and XOR are rules that a circuit implementation must preserve. Real implementations have propagation delay, power use and electrical limits — topics that connect this lab to transistor circuits and timing.</p></section>
 <footer class="lab-links"><a href="/tracks/digital-logic/" data-i18n="backTrack">← Digital Logic path</a><a href="/lessons/logic/bit-and-voltage/" data-i18n="lessonLink">Continue the first lesson →</a></footer>
 </main>
