@@ -39,6 +39,17 @@ const tracks = [
         </div>
       </section>
       <section class="stats-strip"><div class="shell stats-inner"><span data-i18n="statsText">Built around first principles, real code and observable machine behavior.</span><div><b>01</b> <small>THINK</small><b>02</b> <small>BUILD</small><b>03</b> <small>MEASURE</small></div></div></section>
+      <section class="story-chain shell" aria-labelledby="story-chain-title">
+        <div class="chain-heading"><div><div class="eyebrow" data-i18n="chainEyebrow">THE LEARNING STORY</div><h2 id="story-chain-title" data-i18n="chainTitle">Follow the idea, layer by layer.</h2></div><p data-i18n="chainLead">One concept becomes the bridge to the next. The first story follows a bit from software into the physical world.</p></div>
+        <div class="chain-steps">
+          <a href="/systems-academy/lessons/logic/bit-and-voltage/#scene-1"><b>01</b><span data-i18n="chain1">The software problem</span><i>↗</i></a>
+          <a href="/systems-academy/lessons/logic/bit-and-voltage/#scene-2"><b>02</b><span data-i18n="chain2">The bit abstraction</span><i>↗</i></a>
+          <a href="/systems-academy/lessons/logic/bit-and-voltage/#scene-3"><b>03</b><span data-i18n="chain3">Voltage and signals</span><i>↗</i></a>
+          <a href="/systems-academy/lessons/logic/bit-and-voltage/#scene-4"><b>04</b><span data-i18n="chain4">Logic gates</span><i>↗</i></a>
+          <a href="/systems-academy/lessons/logic/bit-and-voltage/#scene-5"><b>05</b><span data-i18n="chain5">C and the compiler</span><i>↗</i></a>
+          <a href="/systems-academy/lessons/logic/bit-and-voltage/#scene-6"><b>06</b><span data-i18n="chain6">Test it yourself</span><i>↗</i></a>
+        </div>
+      </section>
       <section class="section shell" id="tracks">
         <div class="section-heading"><div><div class="eyebrow" data-i18n="curriculumEyebrow">THE CURRICULUM</div><h2 data-i18n="tracksTitle">Four layers. One mental model.</h2></div><p data-i18n="tracksLead">Each track answers a different question about how software becomes computation.</p></div>
         <div class="track-grid">
@@ -87,7 +98,7 @@ const tracks = [
           heroTitle:'Understand what happens <em>beneath</em> your code.',heroLead:'A rigorous, visual and hands-on journey from Boolean logic to CPU architecture, memory and algorithms.',
           explore:'Explore the curriculum',startLesson:'Start with lesson 01',tracksLabel:'learning tracks',modulesLabel:'core modules',languageLabel:'+ Assembly',
           statsText:'Built around first principles, real code and observable machine behavior.',curriculumEyebrow:'THE CURRICULUM',tracksTitle:'Four layers. One mental model.',tracksLead:'Each track answers a different question about how software becomes computation.',
-          modulesCount:'4 modules',methodEyebrow:'HOW WE LEARN',methodTitle:'Not memorization.<br/><em>Engineering intuition.</em>',methodLead:'Start with a real software problem. Build a mental model. Inspect the machine-level consequences. Then test your understanding.',
+          modulesCount:'4 modules',chainEyebrow:'THE LEARNING STORY',chainTitle:'Follow the idea, layer by layer.',chainLead:'One concept becomes the bridge to the next. The first story follows a bit from software into the physical world.',chain1:'The software problem',chain2:'The bit abstraction',chain3:'Voltage and signals',chain4:'Logic gates',chain5:'C and the compiler',chain6:'Test it yourself',methodEyebrow:'HOW WE LEARN',methodTitle:'Not memorization.<br/><em>Engineering intuition.</em>',methodLead:'Start with a real software problem. Build a mental model. Inspect the machine-level consequences. Then test your understanding.',
           step1Title:'Problem first',step1Desc:'Why does this concept matter in production software?',step2Title:'Visual mental model',step2Desc:'Diagrams make invisible structures and data flows visible.',step3Title:'Code and hardware',step3Desc:'Connect C and Assembly to registers, memory and logic.',step4Title:'Experiment',step4Desc:'Run a small lab, inspect the output and explain the result.',
           lessonEyebrow:'MODULE 01 · DIGITAL LOGIC',lessonTitle:'From a line of C to a logic gate.',available:'AVAILABLE NOW',lessonKicker:'THE FIRST PRINCIPLE',openLesson:'Open full lesson ↗',
           lessonQuestion:'Does a CPU understand the number 1?',lessonIntro:'A program is not executed by a mysterious software layer. It is transformed into machine instructions, then implemented through physical circuits whose signals are interpreted as binary states.',
@@ -100,7 +111,7 @@ const tracks = [
           heroTitle:'آنچه در <em>زیرِ</em> کد شما اتفاق می‌افتد را بفهمید.',heroLead:'مسیر آموزشی عمیق، تصویری و عملی از منطق بولی تا معماری CPU، حافظه و الگوریتم‌ها.',
           explore:'مشاهده برنامه آموزشی',startLesson:'شروع از درس اول',tracksLabel:'مسیر آموزشی',modulesLabel:'ماژول اصلی',languageLabel:'+ اسمبلی',
           statsText:'آموزش بر پایه اصول بنیادی، کد واقعی و مشاهده رفتار ماشین.',curriculumEyebrow:'برنامه آموزشی',tracksTitle:'چهار لایه؛ یک مدل ذهنی.',tracksLead:'هر مسیر به پرسشی متفاوت درباره تبدیل نرم‌افزار به محاسبه پاسخ می‌دهد.',
-          modulesCount:'۴ ماژول',methodEyebrow:'روش یادگیری',methodTitle:'نه حفظ کردن؛<br/><em>شهود مهندسی.</em>',methodLead:'با یک مسئله واقعی نرم‌افزاری شروع می‌کنیم، مدل ذهنی می‌سازیم، پیامدهای سطح ماشین را بررسی می‌کنیم و در پایان دانسته‌ها را می‌آزماییم.',
+          modulesCount:'۴ ماژول',chainEyebrow:'داستان یادگیری',chainTitle:'مفهوم را لایه‌به‌لایه دنبال کن.',chainLead:'هر مفهوم پلی به مفهوم بعدی است. داستان اول، مسیر یک بیت را از نرم‌افزار تا جهان فیزیکی دنبال می‌کند.',chain1:'مسئله نرم‌افزاری',chain2:'انتزاع بیت',chain3:'ولتاژ و سیگنال',chain4:'گیت‌های منطقی',chain5:'C و کامپایلر',chain6:'آزمایش عملی',methodEyebrow:'روش یادگیری',methodTitle:'نه حفظ کردن؛<br/><em>شهود مهندسی.</em>',methodLead:'با یک مسئله واقعی نرم‌افزاری شروع می‌کنیم، مدل ذهنی می‌سازیم، پیامدهای سطح ماشین را بررسی می‌کنیم و در پایان دانسته‌ها را می‌آزماییم.',
           step1Title:'ابتدا مسئله',step1Desc:'این مفهوم در نرم‌افزار واقعی چه اهمیتی دارد؟',step2Title:'مدل ذهنی تصویری',step2Desc:'نمودارها ساختارها و جریان‌های پنهان داده را آشکار می‌کنند.',step3Title:'کد و سخت‌افزار',step3Desc:'C و Assembly را به ثبات‌ها، حافظه و منطق پیوند می‌دهیم.',step4Title:'آزمایش',step4Desc:'یک آزمایش کوچک اجرا می‌کنیم، خروجی را می‌سنجیم و توضیح می‌دهیم.',
           lessonEyebrow:'ماژول ۰۱ · منطق دیجیتال',lessonTitle:'از یک خط کد C تا یک گیت منطقی.',available:'اکنون در دسترس',lessonKicker:'اصل بنیادی',openLesson:'مشاهده درس کامل ↗',
           lessonQuestion:'آیا CPU عدد ۱ را می‌فهمد؟',lessonIntro:'برنامه توسط یک لایه جادویی نرم‌افزاری اجرا نمی‌شود. ابتدا به دستورالعمل‌های ماشین تبدیل می‌شود و سپس مدارهای فیزیکی آن را اجرا می‌کنند؛ سیگنال‌های این مدارها به‌صورت وضعیت‌های دودویی تفسیر می‌شوند.',
