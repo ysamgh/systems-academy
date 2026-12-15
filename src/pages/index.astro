@@ -1,13 +1,13 @@
 ---
 import '../styles/global.css';
 const tracks = [
-  { id: 'digital-logic', n: '01', en: 'Digital Logic', fa: 'منطق دیجیتال', descEn: 'From binary abstraction to gates, circuits and state.', descFa: 'از انتزاع دودویی تا گیت‌ها، مدارها و حالت‌ها.', modules: 6, level: 'Foundation' },
-  { id: 'computer-architecture', n: '02', en: 'Computer Architecture', fa: 'معماری کامپیوتر', descEn: 'How processors execute instructions and move data.', descFa: 'پردازنده چگونه دستورها را اجرا و داده‌ها را جابه‌جا می‌کند.', modules: 6, level: 'Core systems' },
+  { id: 'digital-logic', n: '01', en: 'Digital Logic', fa: 'منطق دیجیتال', descEn: 'From binary abstraction to gates, circuits and state.', descFa: 'از انتزاع دودویی تا گیت‌ها، مدارها و حالت‌ها.', modules: 6, level: 'Foundation', levelFa: 'پایه' },
+  { id: 'computer-architecture', n: '02', en: 'Computer Architecture', fa: 'معماری کامپیوتر', descEn: 'How processors execute instructions and move data.', descFa: 'پردازنده چگونه دستورها را اجرا و داده‌ها را جابه‌جا می‌کند.', modules: 6, level: 'Core systems', levelFa: 'هسته سیستم‌ها' },
   { id: 'systems-programming', n: '03', en: 'Systems Programming', fa: 'برنامه‌نویسی سیستمی', descEn: 'C, assembly, compilers, linking and machine interfaces.', descFa: 'زبان C، اسمبلی، کامپایلر، پیونددهی و رابط‌های ماشین.', modules: 6, level: 'Core systems' },
   { id: 'operating-systems', n: '04', en: 'Operating Systems', fa: 'سیستم‌عامل‌ها', descEn: 'Processes, threads, virtual memory and resource control.', descFa: 'فرایند، نخ، حافظه مجازی و مدیریت منابع.', modules: 6, level: 'Core systems' },
-  { id: 'algorithms-data-structures', n: '05', en: 'Algorithms & Data Structures', fa: 'الگوریتم و ساختمان داده', descEn: 'Reason about complexity, memory locality and trade-offs.', descFa: 'تحلیل پیچیدگی، محلی‌بودن حافظه و بده‌بستان‌های طراحی.', modules: 6, level: 'Engineering' },
-  { id: 'networks-distributed-systems', n: '06', en: 'Networks & Distributed Systems', fa: 'شبکه و سیستم‌های توزیع‌شده', descEn: 'Protocols, communication, coordination and reliability.', descFa: 'پروتکل‌ها، ارتباط، هماهنگی و قابلیت اطمینان.', modules: 5, level: 'Advanced' },
-  { id: 'software-architecture', n: '07', en: 'Software Architecture', fa: 'معماری نرم‌افزار', descEn: 'Design systems that remain understandable and evolvable.', descFa: 'طراحی سیستم‌های قابل فهم، نگهداری و توسعه.', modules: 5, level: 'Applied' }
+  { id: 'algorithms-data-structures', n: '05', en: 'Algorithms & Data Structures', fa: 'الگوریتم و ساختمان داده', descEn: 'Reason about complexity, memory locality and trade-offs.', descFa: 'تحلیل پیچیدگی، محلی‌بودن حافظه و بده‌بستان‌های طراحی.', modules: 6, level: 'Engineering', levelFa: 'مهندسی' },
+  { id: 'networks-distributed-systems', n: '06', en: 'Networks & Distributed Systems', fa: 'شبکه و سیستم‌های توزیع‌شده', descEn: 'Protocols, communication, coordination and reliability.', descFa: 'پروتکل‌ها، ارتباط، هماهنگی و قابلیت اطمینان.', modules: 5, level: 'Advanced', levelFa: 'پیشرفته' },
+  { id: 'software-architecture', n: '07', en: 'Software Architecture', fa: 'معماری نرم‌افزار', descEn: 'Design systems that remain understandable and evolvable.', descFa: 'طراحی سیستم‌های قابل فهم، نگهداری و توسعه.', modules: 5, level: 'Applied', levelFa: 'کاربردی' }
 ];
 ---
 <!doctype html>
@@ -57,7 +57,7 @@ const tracks = [
         <div class="section-heading"><div><div class="eyebrow" data-i18n="curriculumEyebrow">THE CURRICULUM</div><h2 data-i18n="tracksTitle">Seven connected paths. One systems model.</h2></div><p data-i18n="tracksLead">Move from physical logic to software architecture. Each path has prerequisites, outcomes and a practical project.</p></div>
         <div class="track-grid">
           {tracks.map((track) => <a class="track-card" href={`/tracks/${track.id}/`} data-track={track.id}>
-            <div class="track-top"><span class="track-number">{track.n}</span><span class="track-level">{track.level}</span></div>
+            <div class="track-top"><span class="track-number">{track.n}</span><span class="track-level" data-en={track.level} data-fa={track.levelFa}>{track.level}</span></div>
             <div class="track-icon" data-icon={track.id}>{track.id === 'digital-logic' ? '⌁' : track.id === 'computer-architecture' ? '▦' : track.id === 'systems-programming' ? '⌘' : track.id === 'operating-systems' ? '▤' : track.id === 'algorithms-data-structures' ? '∑' : track.id === 'networks-distributed-systems' ? '⇄' : '◇'}</div>
             <h3 data-en={track.en} data-fa={track.fa}>{track.en}</h3><p data-en={track.descEn} data-fa={track.descFa}>{track.descEn}</p>
             <div class="track-bottom"><span data-en={`${track.modules} modules`} data-fa={`${track.modules} ماژول`}>{track.modules} modules</span><span class="arrow">↗</span></div>
