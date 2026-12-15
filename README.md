@@ -1,17 +1,19 @@
 # Systems Academy
 
-**From Code to Silicon**
+**From Code to Silicon** — a bilingual, mobile-first, interactive academy for understanding computer systems from first principles.
 
-A bilingual, interactive learning platform for computer systems: digital logic, computer architecture, discrete mathematics, and algorithms & data structures.
+## Learning tracks
+
+- Digital Logic
+- Computer Architecture
+- Applied Discrete Mathematics
+- Algorithms & Data Structures through RAM, CPU and cache behavior
 
 ## Stack
 
-- Astro + TypeScript + MDX
-- Mermaid, SVG, KaTeX, and Shiki
-- Browser-local learning progress
-- GitHub Actions + GitHub Pages
+Astro 5 · TypeScript · MDX · original SVG · browser-local progress · GitHub Actions · GitHub Pages.
 
-## Development
+## Run locally
 
 ```bash
 npm install
@@ -19,11 +21,15 @@ npm run dev
 npm run build
 ```
 
-## Learning tracks
+## Deployment
 
-1. Digital Logic
-2. Computer Architecture
-3. Applied Discrete Mathematics
-4. Algorithms & Data Structures from a hardware perspective
+The GitHub Actions workflow builds the static site and deploys `dist/` to GitHub Pages on every push to `main`. In repository settings, set **Pages → Build and deployment → Source → GitHub Actions** once.
 
-The first module starts with the path from C source code to physical logic gates.
+## Project principles
+
+- Start from real software problems, then move down the stack.
+- Explain the mental model before terminology.
+- Use C and Assembly to connect abstractions to machine behavior.
+- Prefer original SVG diagrams and executable experiments over decorative stock imagery.
+- Persian and English are first-class languages.
+- No VPS, database, paid service or runtime backend is required.
