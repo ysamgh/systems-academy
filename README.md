@@ -1,13 +1,27 @@
-# Systems Academy
+# Systems Engineering Academy
 
-**From Code to Silicon** — a bilingual, mobile-first, interactive academy for understanding computer systems from first principles.
+**Understand the Machine Behind the Code.**
 
-## Learning tracks
+A bilingual, mobile-first learning product for understanding how software becomes computation — from digital logic and processor architecture to operating systems, networks and software architecture.
 
-- Digital Logic
-- Computer Architecture
-- Applied Discrete Mathematics
-- Algorithms & Data Structures through RAM, CPU and cache behavior
+## Product identity
+
+- **Positioning:** Systems Engineering + Computer Science foundations.
+- **Differentiator:** visual explanations, interactive engineering labs and connected learning paths.
+- **Languages:** Persian and English as first-class experiences.
+- **Product goal:** a credible educational product that can grow into advanced labs and guided learning experiences.
+
+## Learning paths
+
+1. Digital Logic
+2. Computer Architecture
+3. Systems Programming
+4. Operating Systems
+5. Algorithms & Data Structures
+6. Networks & Distributed Systems
+7. Software Architecture
+
+Discrete mathematics, C, low-level programming and engineering measurement are shared foundations woven through these paths.
 
 ## Stack
 
@@ -21,15 +35,16 @@ npm run dev
 npm run build
 ```
 
+## Product principles
+
+- Start from real engineering problems, then move down to first principles.
+- Explain the mental model before terminology.
+- Connect code to hardware, runtime behavior and measurable consequences.
+- Prefer original diagrams and executable experiments over decorative imagery.
+- Treat Persian and English as complete, parallel learning experiences.
+- No VPS, paid runtime service or backend is required for the initial product.
+- A learning path is complete only when it includes outcomes, prerequisites, practice and a demonstrable project.
+
 ## Deployment
 
-The GitHub Actions workflow builds the static site and deploys `dist/` to GitHub Pages on every push to `main`. In repository settings, set **Pages → Build and deployment → Source → GitHub Actions** once.
-
-## Project principles
-
-- Start from real software problems, then move down the stack.
-- Explain the mental model before terminology.
-- Use C and Assembly to connect abstractions to machine behavior.
-- Prefer original SVG diagrams and executable experiments over decorative stock imagery.
-- Persian and English are first-class languages.
-- No VPS, database, paid service or runtime backend is required.
+GitHub Actions builds the static site and deploys `dist/` to GitHub Pages on every push to `main`. The custom domain is `academy.molao.ir`.
