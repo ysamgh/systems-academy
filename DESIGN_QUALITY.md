@@ -22,3 +22,10 @@ A precise engineering learning environment: technical editorial typography, purp
 - Check 1440, 1024, 820, 768 and 390 widths.
 - Verify RTL/LTR switching, SVG scaling, code blocks, focus states and touch targets.
 - Run `npm run build` and existing CI checks; record browser QA evidence.
+
+
+## First implementation pass — 2026-12-18
+
+Scoped visual refinements have now been applied to `src/styles/global.css` on this branch. The changes tune the existing visual identity rather than replace it: type scale and line-height, spacing, component surfaces, hover behavior, focus-visible states, responsive rules and reduced-motion fallbacks. Product logic, content and the default branch were not changed.
+
+Static stylesheet integrity check: balanced braces, strings and comments passed. Full build, real-browser viewport review and interaction QA remain pending; do not treat this pass as production-approved until those checks pass.
