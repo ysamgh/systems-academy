@@ -23,3 +23,28 @@ body{background:var(--bg);color:var(--text)}
 html[dir=rtl] .chain-heading h2{letter-spacing:0}
 @media(max-width:900px){.chain-steps{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:650px){.story-chain{padding-block:42px 12px}.chain-heading{align-items:flex-start;flex-direction:column;gap:10px}.chain-steps{grid-template-columns:repeat(2,1fr);gap:8px}.chain-steps a{min-height:96px}.chain-steps span{font-size:10px}}
+
+
+/* Taste Skill 2.6 — technical learning interface */
+:root{--bg:#0b1421;--panel:#121f30;--panel2:#17283b;--muted:#a3b1c2;--text:#edf3f8;--mint:#6ce0c2;--amber:#f0bd70}
+body{line-height:1.72;-webkit-font-smoothing:antialiased}
+.shell{width:min(1200px,calc(100% - 48px))}
+.topbar{height:72px;background:#0b1421f2}
+.brand-mark{border-radius:9px}
+.hero{padding-block:84px 76px;gap:clamp(30px,5vw,72px)}
+.hero h1{line-height:1.16;letter-spacing:-1.8px}
+.hero-lead{max-width:590px;line-height:1.9;color:#aab8c8}
+.hero-visual,.topic-card,.lesson-panel,.lab-panel{border-radius:10px}
+.topic-grid{gap:14px}
+.topic-card{padding:22px;transition:border-color .18s ease,transform .18s ease}
+.topic-card:hover{transform:translateY(-2px)}
+.section{padding-block:76px}
+.section-heading{margin-bottom:30px}
+.section-heading h2,.principles-heading h2{letter-spacing:-.6px;line-height:1.35}
+.chain-steps a{border-radius:8px;box-shadow:none}
+button,a,input,select,textarea{font:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+pre,code{tab-size:2}
+@media(max-width:900px){.hero{padding-block:62px}.topic-grid{gap:10px}}
+@media(max-width:640px){.shell{width:calc(100% - 32px)}.hero{padding:52px 0 58px}.hero h1{font-size:clamp(36px,10vw,45px);letter-spacing:-.8px}.topic-card{padding:15px;min-height:190px}.section{padding-block:52px}.chain-steps a{min-height:92px}}
+@media(prefers-reduced-motion:reduce){.topic-card{transition:none}}
